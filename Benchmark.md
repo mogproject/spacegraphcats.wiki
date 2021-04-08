@@ -57,3 +57,22 @@ if __name__ == '__main__':
     main()
 
 ```
+
+Result
+
+```
+$ grep '\[' bench_before.txt
+[../../spacegraphcats/spacegraphcats/dory_k21_r1/cdbg.gxt;it=10,rp=5]   0.017763 sec/it
+[../../spacegraphcats/spacegraphcats/dory_k21_r2/cdbg.gxt;it=10,rp=5]   0.016949 sec/it
+[../../spacegraphcats/spacegraphcats/dory_k21_r3/cdbg.gxt;it=10,rp=5]   0.017062 sec/it
+[../../spacegraphcats/spacegraphcats/twofoo_k31_r1/cdbg.gxt;it=10,rp=5]   5.905475 sec/it
+[../../spacegraphcats/spacegraphcats/twofoo_k31_r2/cdbg.gxt;it=10,rp=5]   5.031122 sec/it
+[../../spacegraphcats/spacegraphcats/twofoo_k31_r3/cdbg.gxt;it=10,rp=5]   5.570842 sec/it
+$ grep '\[' bench_after.txt
+[../../spacegraphcats/spacegraphcats/dory_k21_r1/cdbg.gxt;it=10,rp=5]   0.018161 sec/it
+[../../spacegraphcats/spacegraphcats/dory_k21_r2/cdbg.gxt;it=10,rp=5]   0.015665 sec/it
+[../../spacegraphcats/spacegraphcats/dory_k21_r3/cdbg.gxt;it=10,rp=5]   0.015520 sec/it
+[../../spacegraphcats/spacegraphcats/twofoo_k31_r1/cdbg.gxt;it=10,rp=5]   6.251367 sec/it
+[../../spacegraphcats/spacegraphcats/twofoo_k31_r2/cdbg.gxt;it=10,rp=5]   5.057915 sec/it
+[../../spacegraphcats/spacegraphcats/twofoo_k31_r3/cdbg.gxt;it=10,rp=5]   4.839162 sec/it
+```
