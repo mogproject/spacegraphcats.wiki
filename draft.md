@@ -21,3 +21,7 @@ Here we computed the frequency of the distance from every vertex to its assigned
 
 #### 3.2 Piece sizes
 
+After fixing the bug, partitioned piece sizes tend to be slightly more variant. Therefore, the maximum piece size tends to be larger after the fix.
+
+```
+```
