@@ -1,7 +1,7 @@
 Fix assignment bug in rdomset.domination_graph (fixes #390)
 
 
-This commit fixes the bug #390.
+This commit fixes bug #390.
 
 ### 1. Testing
 
