@@ -13,9 +13,14 @@ We ran our benchmark code with several datasets and observed almost the same run
 
 ### 3. Statistics
 
-This fix requires a rebuild of catlas. In this section, we argue statistical effects of the fix on vertex partitioning.
+This fix requires a rebuild of catlas. In this section, we argue statistical effects of the fix on vertex partitioning. See [[Fix 390] Statistics](https://github.com/mogproject/spacegraphcats/wiki/%5BFix-390%5D-Statistics) for details.
 
 #### 3.1 Distance profile
 
 Here we compute the frequency of the distance from every vertex to its assigned dominator in the *induced subgraph* on each piece. Due to the bug, the current version may result in a partitioning where a vertex is farther than the radius.
+
+#### 3.2 Piece sizes
+
+
+#### 3.3 Tie breaking
 
