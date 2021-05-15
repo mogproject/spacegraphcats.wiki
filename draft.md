@@ -21,6 +21,3 @@ Here we compute the frequency of the distance from every vertex to its assigned 
 
 #### 3.2 Piece sizes
 
-
-#### 3.3 Tie breaking
-
