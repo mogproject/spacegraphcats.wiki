@@ -17,7 +17,7 @@ This fix requires a rebuild of catlas. In this section, we argue statistical eff
 
 #### 3.1 Distance profile
 
-Here we compute the frequency of the distance from every vertex to its assigned dominator in the *induced subgraph* on each piece. Due to the bug, the current version may result in a partitioning where a vertex is farther than the radius.
+Here we computed the frequency of the distance from every vertex to its assigned dominator in the *induced subgraph* on each piece. Due to the bug, the current version resulted in a partitioning where a vertex is farther than the radius.
 
 #### 3.2 Piece sizes
 
