@@ -27,9 +27,9 @@ Here we compute the frequency of the distance from every vertex to its assigned 
 #### 2. Piece size changes
 
 - dory, k21, r1
+  - before: mean=1.27, min=1, max=4, Q1=1.00, median=1.00, Q3=1.00, variance=0.34, stddev=0.59
+  - after: mean=1.27, min=1, max=4, Q1=1.00, median=1.00, Q3=1.00, variance=0.34, stddev=0.59
 
-before: mean=1.27, min=1, max=4, Q1=1.00, median=1.00, Q3=1.00, variance=0.34, stddev=0.59
-after: mean=1.27, min=1, max=4, Q1=1.00, median=1.00, Q3=1.00, variance=0.34, stddev=0.59
 changes:
 
 ```
@@ -49,9 +49,9 @@ changes:
 |total|465|76|37|2|580|
 
 - dory, k21, r2
+  - before: mean=1.51, min=1, max=7, Q1=1.00, median=1.00, Q3=1.00, variance=1.15, stddev=1.07
+  - after: mean=1.51, min=1, max=6, Q1=1.00, median=1.00, Q3=1.00, variance=1.11, stddev=1.05
 
-before: mean=1.51, min=1, max=7, Q1=1.00, median=1.00, Q3=1.00, variance=1.15, stddev=1.07
-after: mean=1.51, min=1, max=6, Q1=1.00, median=1.00, Q3=1.00, variance=1.11, stddev=1.05
 changes:
 
 ```
@@ -76,9 +76,9 @@ changes:
 |total|383|7|70|10|14|2|1|487|
 
 - dory, k21, r3
+  - before: mean=1.51, min=1, max=7, Q1=1.00, median=1.00, Q3=1.00, variance=1.17, stddev=1.08
+  - after: mean=1.51, min=1, max=7, Q1=1.00, median=1.00, Q3=1.00, variance=1.14, stddev=1.07
 
-before: mean=1.51, min=1, max=7, Q1=1.00, median=1.00, Q3=1.00, variance=1.17, stddev=1.08
-after: mean=1.51, min=1, max=7, Q1=1.00, median=1.00, Q3=1.00, variance=1.14, stddev=1.07
 changes:
 
 ```
@@ -104,9 +104,9 @@ changes:
 |total|383|5|71|9|15|2|1|486|
 
 - twofoo, k31, r1
+  - before: mean=1.64, min=1, max=6, Q1=1.00, median=1.00, Q3=2.00, variance=0.79, stddev=0.89
+  - after: mean=1.64, min=1, max=8, Q1=1.00, median=1.00, Q3=2.00, variance=0.87, stddev=0.93
 
-before: mean=1.64, min=1, max=6, Q1=1.00, median=1.00, Q3=2.00, variance=0.79, stddev=0.89
-after: mean=1.64, min=1, max=8, Q1=1.00, median=1.00, Q3=2.00, variance=0.87, stddev=0.93
 changes:
 
 ```
@@ -136,9 +136,9 @@ changes:
 |total|74677|24920|22355|2554|815|3|0|0|125324|
 
 - twofoo, k31, r2
+  - before: mean=2.47, min=1, max=9, Q1=1.00, median=2.00, Q3=4.00, variance=2.87, stddev=1.70
+  - after: mean=2.47, min=1, max=12, Q1=1.00, median=2.00, Q3=4.00, variance=3.34, stddev=1.83
 
-before: mean=2.47, min=1, max=9, Q1=1.00, median=2.00, Q3=4.00, variance=2.87, stddev=1.70
-after: mean=2.47, min=1, max=12, Q1=1.00, median=2.00, Q3=4.00, variance=3.34, stddev=1.83
 changes:
 
 ```
@@ -175,9 +175,9 @@ changes:
 |total|39029|9415|11037|11305|7837|3429|1141|232|11|0|0|0|83436|
 
 - twofoo, k31, r3
+  - before: mean=2.56, min=1, max=12, Q1=1.00, median=2.00, Q3=4.00, variance=3.39, stddev=1.84
+  - after: mean=2.56, min=1, max=13, Q1=1.00, median=2.00, Q3=4.00, variance=3.80, stddev=1.95
 
-before: mean=2.56, min=1, max=12, Q1=1.00, median=2.00, Q3=4.00, variance=3.39, stddev=1.84
-after: mean=2.56, min=1, max=13, Q1=1.00, median=2.00, Q3=4.00, variance=3.80, stddev=1.95
 changes:
 
 ```
